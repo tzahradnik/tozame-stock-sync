@@ -25,12 +25,24 @@ jobs:
       - run: pip install openpyxl
 
       - name: Generate stock_import.xml
+        id: mij
+        continue-on-error: true
         env:
           MIJEUROPE_FEED_URL: ${{ secrets.MIJEUROPE_FEED_URL }}
           OUT_DIR: public
         run: |
           mkdir -p public
           python convert_feed_xml.py
+
+      - name: Keep last stock_import.xml if mijeurope blocked download
+        if: steps.mij.outcome == 'failure'
+        run: |
+          mkdir -p public
+          curl -fsSL -o public/stock_import.xml \
+            "https://raw.githubusercontent.com/${{ github.repository }}/gh-pages/stock_import.xml"
+          curl -fsSL -o public/unmatched_products.csv \
+            "https://raw.githubusercontent.com/${{ github.repository }}/gh-pages/unmatched_products.csv" || true
+          echo "::warning::mijeurope feed nedostupny, ponechan posledni stock_import.xml"
 
       - name: Generate stock_import_hobbychef.xml (Yaxell, Hasegawa, Naniwa)
         continue-on-error: true
@@ -74,3 +86,9 @@ jobs:
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./public
+
+      - name: Fail run if mijeurope feed was not refreshed
+        if: steps.mij.outcome == 'failure'
+        run: |
+          echo "::error::mijeurope feed se nepodarilo stahnout (blokace IP), stock_import.xml je z predchoziho behu"
+          exit 1
