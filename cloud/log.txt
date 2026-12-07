@@ -1,0 +1,61 @@
+2026-12-02 14:13 [hobbychef] mark: 41 kódů zapsáno
+2026-12-02 14:13 [hobbychef] audit: kurzor +80
+2026-12-02 14:13 [mij-web] plan: web MIJ 765 kódů (0 nových URL), ke skrytí 0, k odkrytí 0, safe=True
+2026-12-02 14:14 [mij] run: feed 3.8 h, změn 125, zápisů 124 (audit 80: 0 nesouladů), nenalezeno v Shoptetu: C2567 + 32 z auditu, chyby 0
+2026-12-02 14:14 [hobbychef] run: feed 3.9 h, změn 41, zápisů 41 (audit 80: 0 nesouladů), nenalezeno 0, chyby 0
+2026-12-02 14:14 [mij-web] run: skryto 0, odkryto 0 (safe, 765 URL na webu MIJ)
+2026-12-03 14:11 [mij] mark: 124 kódů zapsáno
+2026-12-03 14:12 [mij] audit: kurzor +80
+2026-12-03 14:14 [hobbychef] mark: 53 kódů zapsáno
+2026-12-03 14:14 [hobbychef] audit: kurzor +80
+2026-12-03 14:14 [mij-web] plan: web MIJ 765 kódů (0 nových URL), ke skrytí 0, k odkrytí 0, safe=True
+2026-12-03 14:15 [mij] run: feed 7.7 h, změn 124, zápisů 123 (122 ze změn, audit 80: 1 nesoulad C0879 +2), nenalezeno v Shoptetu: C0742, C0747 (audit), chyby 0
+2026-12-03 14:15 [hobbychef] run: feed 7.8 h, změn 53, zápisů 53 (audit 80: 0 nesouladů), nenalezeno 0, chyby 0
+2026-12-03 14:15 [mij-web] run: skryto 0, odkryto 0 (safe, 765 URL na webu MIJ)
+2026-12-04 14:14 [mij] audit: kurzor +80
+2026-12-04 14:16 [hobbychef] mark: 26 kódů zapsáno
+2026-12-04 14:17 [hobbychef] audit: kurzor +80
+2026-12-04 14:17 [mij-web] plan: web MIJ 765 kódů (0 nových URL), ke skrytí 0, k odkrytí 0, safe=True
+2026-12-04 14:17 [mij] run: feed 4.2 h, změn 0, zápisů 0 (audit 80 kódů, 0 nesouladů), přeskočeno 12 mimo Shoptet (C1382 C1387 C1388 C1390 C1392 C1445 C1453 C1454 C1533 C1536 C1754B C1754R), chyby 0
+2026-12-04 14:17 [hobbychef] run: feed 4.3 h, změn 26, zápisů 25 (audit 0 z 72 kódů), přeskočeno 1 mimo Shoptet (37171), chyby 0
+2026-12-04 14:17 [mij-web] run: skryto 0, odkryto 0 (safe, 765 kódů na webu MIJ)
+2026-12-06 07:24 [mij] mark: 21 kódů zapsáno
+2026-12-06 07:25 [mij] mark: 25 kódů zapsáno
+2026-12-06 07:26 [mij] mark: 25 kódů zapsáno
+2026-12-06 07:26 [mij] mark: 24 kódů zapsáno
+2026-12-06 07:27 [mij] mark: 25 kódů zapsáno
+2026-12-06 07:28 [mij] mark: 25 kódů zapsáno
+2026-12-06 07:29 [mij] mark: 24 kódů zapsáno
+2026-12-06 07:29 [mij] mark: 25 kódů zapsáno
+2026-12-06 07:30 [mij] mark: 25 kódů zapsáno
+2026-12-06 07:31 [mij] mark: 25 kódů zapsáno
+2026-12-06 07:32 [mij] mark: 25 kódů zapsáno
+2026-12-06 07:32 [mij] mark: 9 kódů zapsáno
+2026-12-06 07:33 [mij] audit: kurzor +80
+2026-12-06 07:33 [hobbychef] mark: 23 kódů zapsáno
+2026-12-06 07:34 [hobbychef] mark: 24 kódů zapsáno
+2026-12-06 07:35 [hobbychef] mark: 19 kódů zapsáno
+2026-12-06 07:36 [hobbychef] mark: 1 kódů zapsáno
+2026-12-06 07:36 [hobbychef] audit: kurzor +80
+2026-12-06 07:36 [mij-web] plan: web MIJ 765 kódů (0 nových URL), ke skrytí 0, k odkrytí 0, safe=True
+2026-12-06 07:36 [mij] run: feed 10.9 h, změn 278, zápisů 275 (audit 56 kódů, 0 nesouladů), přeskočeno 3 změny mimo Shoptet (C2567 C4083 C4084) + 19 audit mimo Shoptet (C1831 C1832 C1850 C1851 C1853 C1854 C1855 C1868 C1869 C1939 C1963 C1964 C1966 C1975 C1976 C1977 C1981 C1983 C2224), chyby 0
+2026-12-06 07:36 [hobbychef] run: feed 11.1 h, změn 67, zápisů 66 (audit 47 kódů, 0 nesouladů), přeskočeno 1 mimo Shoptet (37171), chyby 0
+2026-12-06 07:36 [mij-web] run: skryto 0, odkryto 0 (safe, 765 kódů na webu MIJ)
+2026-12-06 15:13 [mij] audit: kurzor +80
+2026-12-06 15:35 [hobbychef] audit: kurzor +80
+2026-12-06 15:35 [mij-web] plan: web MIJ 765 kódů (0 nových URL), ke skrytí 0, k odkrytí 0, safe=True
+2026-12-06 15:35 [mij] run: feed 18,3 h, změn 0, zápisů 0 (audit 80 kódů, 0 nesouladů), nenalezeno v Shoptetu 18 (C2441, C2442B, C2447, C2448, C2449, C2452, C2454, C2455, C2482, C2489, C2522, C2567, C2569, C2688, C2689, C2690, C2692, C2770), chyby 0
+2026-12-06 15:35 [hobbychef] run: feed 18,8 h, změn 0, zápisů 0 (audit 80 kódů, 0 nesouladů), nenalezeno v Shoptetu 1 (37171), chyby 0
+2026-12-06 15:35 [mij-web] run: skryto 0, odkryto 0 (safe, 765 URL na webu MIJ)
+2026-12-07 15:36 [mij] mark: 224 kódů zapsáno
+2026-12-07 15:36 [mij] audit: kurzor +80
+2026-12-07 15:37 [hobbychef] mark: 27 kódů zapsáno
+2026-12-07 15:37 [hobbychef] audit: kurzor +80
+2026-12-07 15:37 [mij-web] plan: web MIJ 765 kódů (0 nových URL), ke skrytí 0, k odkrytí 0, safe=True
+2026-12-07 15:37 [mij] run: feed 4,9 h, změn 224, zápisů 219 (audit 58 kódů, 0 nesouladů), nenalezeno v Shoptetu 5 změn (C3011, C4083, C4084, C6560E, C7631) + 14 audit (C2801, C2804, C2811, C2813, C2951, C2952, C3010, C3012, C3013, C3014, C3115, C3117, C3218, C3724), chyby 0
+2026-12-07 15:37 [hobbychef] run: feed 6,4 h, změn 27, zápisů 27 (audit 64 kódů, 0 nesouladů), nenalezeno v Shoptetu 0, chyby 0
+2026-12-07 15:37 [mij-web] run: skryto 0, odkryto 0 (safe, 765 URL na webu MIJ)
+2026-12-07 15:45 [mij] mark: 4 kódů zapsáno
+2026-12-07 15:48 [mij] mark: 137 kódů zapsáno
+2026-12-07 15:48 [mij] ruční run: feed MIJ vygenerován lokálně (GitHub Actions blokováno MIJ, ranní feed měl C2443=0, MIJ teď 17), změn 143, zápisů 141, nenalezeno C2567 a C4083, chyby 0
+2026-12-07 20:42 [setup] stav převeden z Macu (sklad-sync) do cloudu
