@@ -76,3 +76,7 @@
 2026-12-08 21:46 [mij] ruční srovnání z Macu (konektor rutiny míří na pokojicky-tepe.cz): feed 0.4 h, změn 104, zápisů 104 (C2610 +2 kvůli objednávce 2026000158), audit přeskočen, chyby: žádné
 2026-12-08 21:46 [hobbychef] ruční srovnání z Macu: feed 3.7 h, změn 41, zápisů 41, audit přeskočen, chyby: žádné
 2026-12-08 21:56 [mij] zavedena rezerva MIJ_RESERVE=2 (zásoba MIJ do 2 ks = 0 v Shoptetu): 21 kódů 1->0, zápisů 11, nenalezeno v Shoptetu: C0662 C1387 C2522 C5339 C5354 C6015 C6560A C7762 C7835 PB0101
+2026-12-08 22:01 [mij] run: feed 0.7 h, změn 0, zápisů 0 (audit 80 kódů, 0 nesouladů), nenalezeno v Shoptetu: 53 kódů, chyby: žádné
+2026-12-08 22:01 [hobbychef] run: feed 4.0 h, změn 0, zápisů 0 (audit 80 kódů, 0 nesouladů), nenalezeno v Shoptetu: 0, chyby: žádné
+2026-12-08 22:01 [mij-web] run: skryto 0, odkryto 0, safe=True
+2026-12-08 22:01 [mij-nove] run: nových 0 (), čeká celkem 10, safe=True
