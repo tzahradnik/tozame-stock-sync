@@ -69,3 +69,7 @@
 2026-12-08 12:36 [hobbychef] run: feed 10.9 h, změn 0, zápisů 0 (audit 80 kódů, 0 nesouladů), nenalezeno v Shoptetu: 37171, chyby: žádné (rate limit, zopakováno)
 2026-12-08 12:36 [mij-web] run: skryto 0, odkryto 0, safe=True
 2026-12-08 12:36 [mij-nove] run: nových 0 (), čeká celkem 10, safe=True
+2026-12-08 17:35 [mij] run: feed 0.3 h, změn 80, zápisů 0 - PŘERUŠENO: Shoptet konektor je připojen k e-shopu pokojicky-tepe.cz (ne tozame.cz), žádný kód z feedu v něm není
+2026-12-08 17:35 [hobbychef] run: feed 15.9 h, změn 0, zápisů 0 - PŘERUŠENO: špatný e-shop v konektoru (pokojicky-tepe.cz)
+2026-12-08 17:35 [mij-web] run: přeskočeno (špatný e-shop v konektoru)
+2026-12-08 17:35 [mij-nove] run: přeskočeno (špatný e-shop v konektoru)
