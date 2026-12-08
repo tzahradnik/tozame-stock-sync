@@ -1,0 +1,28 @@
+{
+ "run_at": "2026-12-08T09:44:59.674Z",
+ "mij": {
+  "ok": true,
+  "at": "2026-12-08T09:45:01.356Z",
+  "items": 1158,
+  "unmatched": 197
+ },
+ "hobbychef": {
+  "ok": true,
+  "at": "2026-12-08T00:40:23.000Z",
+  "items": 209,
+  "source": "github-pages"
+ },
+ "mijweb": {
+  "ok": true,
+  "at": "2026-12-08T09:45:02.607Z",
+  "urls": 765,
+  "codes": 765,
+  "missing": 0,
+  "safe": true
+ },
+ "google": {
+  "ok": true,
+  "at": "2026-12-08T09:45:03.096Z",
+  "mij_visible": 747
+ }
+}
