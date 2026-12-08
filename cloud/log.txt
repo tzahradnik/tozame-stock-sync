@@ -59,3 +59,6 @@
 2026-12-07 15:48 [mij] mark: 137 kódů zapsáno
 2026-12-07 15:48 [mij] ruční run: feed MIJ vygenerován lokálně (GitHub Actions blokováno MIJ, ranní feed měl C2443=0, MIJ teď 17), změn 143, zápisů 141, nenalezeno C2567 a C4083, chyby 0
 2026-12-07 20:42 [setup] stav převeden z Macu (sklad-sync) do cloudu
+2026-12-08 07:33 [mij] run: data ve větvi stock-data chybí (status.json), nic nezapsáno
+2026-12-08 07:33 [hobbychef] run: data ve větvi stock-data chybí (status.json), nic nezapsáno
+2026-12-08 07:33 [mij-web] run: webplan selhal (chybí status.json), nic neskryto ani odkryto, safe=false
