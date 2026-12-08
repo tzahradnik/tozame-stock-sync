@@ -10,9 +10,11 @@ Před použitím: git fetch origin stock-data  (skript čte soubory přes `git s
   webplan                   JSON hide/unhide/info pro viditelnost MIJ podle webu MIJ
   mark-hidden KOD=GUID...   zapíše produkty skryté synchronizací
   mark-shown KOD...         odebere je ze seznamu skrytých
+  newplan                   JSON nových produktů MIJ (ve feedu skladem, na webu MIJ, v Shoptetu nejsou), které ještě
+                            nebyly oznámené; rovnou je zapíše do nove-produkty-videno.json (první běh = jen výchozí stav)
   log TEXT                  připíše řádek do log.txt (čas Europe/Prague)
 """
-import json, os, subprocess, sys, datetime as dt, xml.etree.ElementTree as ET
+import csv, io, json, os, re, subprocess, sys, datetime as dt, xml.etree.ElementTree as ET
 from zoneinfo import ZoneInfo
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -21,6 +23,7 @@ AUDIT = 80
 FEEDS = {'mij': 'stock_import.xml', 'hobbychef': 'stock_import_hobbychef.xml'}
 HIDDEN = os.path.join(HERE, 'mij-web-skryto.json')
 LOG = os.path.join(HERE, 'log.txt')
+SEEN = os.path.join(HERE, 'nove-produkty-videno.json')
 
 
 def data(name):
@@ -114,6 +117,33 @@ def main():
         for k in a[1:]:
             hidden.pop(k, None)
         json.dump(hidden, open(HIDDEN, 'w'), indent=1, ensure_ascii=False, sort_keys=True); print('ok')
+    elif cmd == 'newplan':
+        status = json.loads(data('status.json')); web = json.loads(data('mij-web.json'))
+        webset = set(web['codes']); ages = {}
+        for k in ('mij', 'mijweb'):
+            at = status.get(k, {}).get('at')
+            ages[k] = round((dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(at.replace('Z', '+00:00'))).total_seconds() / 3600, 1) if at else None
+        ok = bool(web.get('safe')) and all(v is not None and v <= 36 for v in ages.values())
+        cand = {}
+        for r in csv.DictReader(io.StringIO(data('unmatched_products.csv').decode('utf-8')), delimiter=';'):
+            c = (r.get('mijeurope_code') or '').strip(); c = c[3:] if c.startswith('MIJ') else c
+            try:
+                n = int(float(r.get('stock') or 0))
+            except ValueError:
+                n = 0
+            if n > 0 and c in webset and not c.startswith('X') and not re.fullmatch(r'\d+', c):
+                cand[c] = {'code': c, 'stock': n, 'name': r.get('name'), 'ean': r.get('mijeurope_ean')}
+        first = not os.path.exists(SEEN); seen = jload(SEEN, {})
+        new = [] if first else [v for k, v in sorted(cand.items()) if k not in seen]
+        if ok:
+            today = f"{dt.datetime.now(TZ).date()}"
+            for k, v in cand.items():
+                seen.setdefault(k, {'od': today, 'name': v['name']})
+            json.dump(seen, open(SEEN, 'w'), indent=1, ensure_ascii=False, sort_keys=True)
+        else:
+            new = []
+        print(json.dumps({'new': new, 'baseline': first and ok, 'waiting': sorted(cand), 'info': {'data_age_hours': ages, 'safe': ok}},
+                         ensure_ascii=False, indent=1))
     elif cmd == 'log':
         log(' '.join(a[1:])); print('ok')
     else:
