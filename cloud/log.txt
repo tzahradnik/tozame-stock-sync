@@ -62,3 +62,6 @@
 2026-12-08 07:33 [mij] run: data ve větvi stock-data chybí (status.json), nic nezapsáno
 2026-12-08 07:33 [hobbychef] run: data ve větvi stock-data chybí (status.json), nic nezapsáno
 2026-12-08 07:33 [mij-web] run: webplan selhal (chybí status.json), nic neskryto ani odkryto, safe=false
+2026-12-08 10:50 [mij] run: feed 0.0 h, změn 184, zápisů 183 (audit 62 kódů, 0 nesouladů), nenalezeno v Shoptetu: C2567 C3011 C4083 C7631 (audit: C3757B C3798B C3811B C4080 C4081 C4082 C4084 C4100 C4101 C4102), chyby: jen dočasný rate limit, zopakováno
+2026-12-08 10:50 [hobbychef] run: feed 9.2 h, změn 25, zápisů 24 (audit 80 kódů, 0 nesouladů), nenalezeno v Shoptetu: 37171, chyby: žádné
+2026-12-08 10:50 [mij-web] run: skryto 0, odkryto 0, safe=true
