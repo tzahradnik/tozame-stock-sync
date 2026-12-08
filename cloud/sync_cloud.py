@@ -20,6 +20,7 @@ from zoneinfo import ZoneInfo
 HERE = os.path.dirname(os.path.abspath(__file__))
 TZ = ZoneInfo('Europe/Prague')
 AUDIT = 80
+MIJ_RESERVE = 2  # zasoba MIJ do tohoto poctu vcetne se v Shoptetu zapise jako 0 (od 8. 12. 2026)
 FEEDS = {'mij': 'stock_import.xml', 'hobbychef': 'stock_import_hobbychef.xml'}
 HIDDEN = os.path.join(HERE, 'mij-web-skryto.json')
 LOG = os.path.join(HERE, 'log.txt')
@@ -44,7 +45,9 @@ def feed_of(src):
     for i in ET.fromstring(data(FEEDS[src])):
         c = (i.findtext('CODE') or '').strip(); a = i.findtext('STOCK/AMOUNT')
         if c and a is not None:
-            feed[c] = int(a)
+            n = int(a)
+            # rezerva MIJ: posledni kusy u MIJ casto zmizi driv, nez sync dobehne -> do 2 ks vcetne prodavame 0
+            feed[c] = 0 if src == 'mij' and n <= MIJ_RESERVE else n
     return feed
 
 
