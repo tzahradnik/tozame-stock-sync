@@ -92,3 +92,7 @@
 2026-12-09 17:38 [hobbychef] run: feed 18.1 h, změn 0, zápisů 0 (audit 80 kódů, 0 nesouladů), nenalezeno v Shoptetu: žádné, chyby: žádné
 2026-12-09 17:38 [mij-web] run: skryto 0, odkryto 0, safe=True
 2026-12-09 17:38 [mij-nove] run: nových 0 (), čeká celkem 1 (C2691), safe=True
+2026-12-10 07:39 [mij] run: feed 0.3 h, změn 90, zápisů 90 (audit 74 kódů, 1 nesoulad: C9030 +1), nenalezeno v Shoptetu: C2567 + 15 audit kódů (C8075,C8076,C8899,C8950,C8996,C8998,C9030B,C9033B,C9602,C9604,C9605,C9619,FH01,HB21-16,JH240), chyby: jednorázové 503 u C9030, zopakováno OK
+2026-12-10 07:39 [hobbychef] run: feed 4.9 h, změn 70, zápisů 69 (audit 52 kódů, 0 nesouladů), nenalezeno v Shoptetu: 37171, chyby: žádné
+2026-12-10 07:39 [mij-web] run: skryto 0, odkryto 0, safe=True
+2026-12-10 07:39 [mij-nove] run: nových 0 (), čeká celkem 1 (C2691), safe=True
