@@ -96,3 +96,7 @@
 2026-12-10 07:39 [hobbychef] run: feed 4.9 h, změn 70, zápisů 69 (audit 52 kódů, 0 nesouladů), nenalezeno v Shoptetu: 37171, chyby: žádné
 2026-12-10 07:39 [mij-web] run: skryto 0, odkryto 0, safe=True
 2026-12-10 07:39 [mij-nove] run: nových 0 (), čeká celkem 1 (C2691), safe=True
+2026-12-10 12:37 [mij] run: feed 1.3 h, změn 39, zápisů 39 (audit 71 kódů, 0 nesouladů), nenalezeno v Shoptetu: K210 L0059 L0209 L0209C L0210 L0235 L0315 L0705 L0706 L0707 L0712 L0933 PB0100 PB0101 PB0102 PB0104 PB0105 PB0106 RW0007 RW0009 RW0010 RW0016 RW0022 RW0023 RW0030 RW0031 RW0032 RW0033 RW0036 C0032 C0033 C0034 C0036 C0036S C0073 C0269 (a další), chyby: žádné
+2026-12-10 12:37 [hobbychef] run: feed 10.0 h, změn 0, zápisů 0 (audit 80 kódů, 0 nesouladů), nenalezeno v Shoptetu: žádné, chyby: žádné
+2026-12-10 12:37 [mij-web] run: skryto 0, odkryto 0, safe=True
+2026-12-10 12:37 [mij-nove] run: nových 0 (), čeká celkem 1 (C2691), safe=True
