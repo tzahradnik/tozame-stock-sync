@@ -112,3 +112,7 @@
 2026-12-11 12:37 [hobbychef] run: feed 7.0 h, změn 0, zápisů 0 (audit 80 kódů, 0 nesouladů), nenalezeno v Shoptetu: žádné, chyby: žádné (jen dočasný rate limit, zopakováno)
 2026-12-11 12:37 [mij-web] run: skryto 0, odkryto 0, safe=True
 2026-12-11 12:37 [mij-nove] run: nových 0 (), čeká celkem 1 (C2691), safe=True
+2026-12-11 17:38 [mij] run: feed 0.3 h, změn 96, zápisů 95 (audit 74 kódů, 0 nesouladů), nenalezeno v Shoptetu: C1869 + 23 auditních kódů (C1453,C1454,C1533,C1536,C1754B,C1754R,C1831,C1832,C1850-C1855,C1868,C1939,C1963,C1964,C1966,C1975-C1977,C1981,C1983), chyby: žádné
+2026-12-11 17:38 [hobbychef] run: feed 12.0 h, změn 0, zápisů 0 (audit 80 kódů, 0 nesouladů), nenalezeno v Shoptetu: 37171, chyby: 3x rate limit, zopakováno OK
+2026-12-11 17:38 [mij-web] run: skryto 0, odkryto 0, safe=true
+2026-12-11 17:38 [mij-nove] run: nových 0 (), čeká celkem 1 (C2691), safe=true
