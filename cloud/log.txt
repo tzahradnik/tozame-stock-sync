@@ -160,3 +160,4 @@
 2026-12-15 07:40 [hobbychef] run: feed 7.5 h, změn 54, zápisů 53 (audit 67 kódů, 0 nesouladů), nenalezeno v Shoptetu: 37171, chyby: žádné (2-3× rate limit, opakováno)
 2026-12-15 07:40 [mij-web] run: skryto 0, odkryto 0, safe=True
 2026-12-15 07:40 [mij-nove] run: nových 0 (), čeká celkem 1 (C2691), safe=True
+2026-12-15 07:40 [mij] oprava: zápisů bylo 112 (ne 114)
