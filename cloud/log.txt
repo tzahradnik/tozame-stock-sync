@@ -175,3 +175,7 @@
 2026-12-16 07:38 [mij-nove] run: nových 0 (), čeká celkem 1 (C2691), safe=True
 2026-12-16 07:38 [mij] oprava předchozího řádku: zápisů 61, všechny u kódů ze změn, audit 80 kódů našel 0 starých nesouladů
 2026-12-16 07:38 [hobbychef] oprava předchozího řádku: audit 80 kódů našel 0 starých nesouladů
+2026-12-16 12:37 [mij] run: feed 1.3 h, změn 15, zápisů 16 (audit 80 kódů, 1 nesoulad: C2261), nenalezeno v Shoptetu: C1831 C1832 C1850 C1851 C1853 C1854 C1855 C1868 C1939 C1963 C1964 C1966 C1975 C1976 C1977 C1981 C1983 C2224, chyby: žádné
+2026-12-16 12:37 [hobbychef] run: feed 6.4 h, změn 0, zápisů 1 (audit 80 kódů, 1 nesoulad: 3423B), nenalezeno v Shoptetu: žádné, chyby: žádné
+2026-12-16 12:37 [mij-web] run: skryto 0, odkryto 0, safe=True
+2026-12-16 12:37 [mij-nove] run: nových 0 (), čeká celkem 1 (C2691), safe=True
