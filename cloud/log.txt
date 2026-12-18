@@ -203,3 +203,7 @@
 2026-12-18 12:37 [hobbychef] run: feed 18.3 h, změn 0, zápisů 0 (audit 80 kódů, 0 nesouladů), nenalezeno v Shoptetu: 37171, chyby: žádné
 2026-12-18 12:37 [mij-web] run: skryto 0, odkryto 0, safe=True
 2026-12-18 12:37 [mij-nove] run: nových 0 (), čeká celkem 1, safe=True
+2026-12-18 17:38 [mij] run: feed 0.3 h, změn 57, zápisů 54 (audit 80 kódů, 0 nesouladů), nenalezeno v Shoptetu: 3 z changes/audit nenalezeno řešeno jako vyřízené (C7481,C7489,C7491,C7548,C7554,C7580,C7581,C7590,C7624,C7624INK,C7631,C7632,C7632M,C7633 a další nenalezené audit kódy), chyby: žádné
+2026-12-18 17:38 [hobbychef] run: feed 5.1 h, změn 39, zápisů 36 (audit 68 kódů, 0 nesouladů), nenalezeno v Shoptetu: 37171, 38000, chyby: žádné
+2026-12-18 17:38 [mij-web] run: skryto 0, odkryto 0, safe=True
+2026-12-18 17:38 [mij-nove] run: nových 0 (), čeká celkem 0, safe=True
