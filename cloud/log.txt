@@ -223,3 +223,4 @@
 2026-12-20 07:37 [hobbychef] run: feed 14.6 h, změn 0, zápisů 0 (audit 80 kódů, 0 nesouladů), nenalezeno v Shoptetu: žádné, chyby: žádné
 2026-12-20 07:37 [mij-web] run: skryto 0, odkryto 0, safe=True
 2026-12-20 07:37 [mij-nove] run: nových 0 (-), čeká celkem 0, safe=True
+2026-12-20 07:37 [mij] oprava: nenalezeno v Shoptetu (31 kódů): C0424 C0426 C0447 C0454 C0458 C0467 C0478 C0481 C0483 C0484 C0484B C0517 C0519 C0520 C0601-C0603 C0605-C0612 C0615 C0637 C0649 C0656-C0659; C0507 a C0491 v předchozím řádku uvedeny omylem
