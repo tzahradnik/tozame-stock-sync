@@ -2,10 +2,9 @@ name: Generate Shoptet stock XML (mijeurope feed)
 
 on:
   schedule:
-    # kazdy den v 5:30 UTC (7:30 CEST) - uprav podle toho, kdy si soubor stahujes
-    - cron: "30 5 * * *"
-    # druhy beh pred dennim syncem skladu ve 14:00 (sklad HobbyChef se meni casteji)
-    - cron: "30 11 * * *"
+    # Kazde 2 hodiny (licha hodina UTC, :47), Worker si vysledek bere v nasledujici sudou :15.
+    # GitHub planovane behy zpozduje i o nekolik hodin a nektere vynecha, proto jich je vic.
+    - cron: "47 1-23/2 * * *"
   workflow_dispatch: {}
 
 permissions:
