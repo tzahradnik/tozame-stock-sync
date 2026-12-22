@@ -51,7 +51,7 @@
   <SHOPITEM>
     <CODE>35500</CODE>
     <STOCK>
-      <AMOUNT>25</AMOUNT>
+      <AMOUNT>24</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -369,7 +369,7 @@
   <SHOPITEM>
     <CODE>PTC-01</CODE>
     <STOCK>
-      <AMOUNT>62</AMOUNT>
+      <AMOUNT>61</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -831,7 +831,7 @@
   <SHOPITEM>
     <CODE>38000</CODE>
     <STOCK>
-      <AMOUNT>10</AMOUNT>
+      <AMOUNT>9</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
