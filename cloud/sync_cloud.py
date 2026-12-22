@@ -20,6 +20,7 @@ from zoneinfo import ZoneInfo
 HERE = os.path.dirname(os.path.abspath(__file__))
 TZ = ZoneInfo('Europe/Prague')
 AUDIT = 80
+FULL_MAX = 200   # vic rozdilu najednou = spis chyba dat, denni kontrolu katalogu neprovadet
 MIJ_RESERVE = 2  # zasoba MIJ do tohoto poctu vcetne se v Shoptetu zapise jako 0 (od 8. 12. 2026)
 FEEDS = {'mij': 'stock_import.xml', 'hobbychef': 'stock_import_hobbychef.xml'}
 HIDDEN = os.path.join(HERE, 'mij-web-skryto.json')
@@ -51,6 +52,28 @@ def feed_of(src):
     return feed
 
 
+def full_check(src, feed, status):
+    """Denni kontrola celeho katalogu z exportu Shoptetu (jednou denne pro kazdy zdroj).
+    Vraci kody k provereni navic k auditu. Skutecny sklad si uloha stejne zjisti pred zapisem."""
+    marker = os.path.join(HERE, f'full-{src}.txt')
+    today = f"{dt.datetime.now(TZ).date()}"
+    if os.path.exists(marker) and open(marker).read().strip() == today:
+        return [], 'dnes uz hotovo'
+    if not status.get('shoptet', {}).get('ok'):
+        return [], 'export Shoptetu neni k dispozici'
+    d = json.loads(data('shoptet-diff.json'))
+    age = (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(d['at'].replace('Z', '+00:00'))).total_seconds() / 3600
+    if age > 6:
+        return [], f'export Shoptetu je stary {age:.0f} h'
+    items = [{'code': c, 'target': feed[c]} for c, have in sorted(d['stock'].items()) if c in feed and have != feed[c]]
+    if src == 'mij':
+        items += [{'code': c, 'target': n} for c, n in sorted(d['sets'].items())]
+    if len(items) > FULL_MAX:
+        return [], f'podezrele mnoho rozdilu ({len(items)}), nezapisuje se'
+    open(marker, 'w').write(today)
+    return items, f'hotovo, rozdilu {len(items)}'
+
+
 def log(msg):
     with open(LOG, 'a') as f:
         f.write(f"{dt.datetime.now(TZ):%Y-%m-%d %H:%M} {msg}\n")
@@ -72,8 +95,13 @@ def main():
         changed = {x['code'] for x in ch}
         audit = [{'code': codes[(cur + i) % len(codes)], 'target': feed[codes[(cur + i) % len(codes)]]} for i in range(min(AUDIT, len(codes)))]
         audit = [x for x in audit if x['code'] not in changed]
+        extra, full = [], 'preskoceno (stary nebo chybny feed)'
+        if s.get('ok', True) and age is not None and age <= 36:
+            extra, full = full_check(src, feed, status)
+        have = changed | {x['code'] for x in audit}
+        audit += [x for x in extra if x['code'] not in have]
         print(json.dumps({'source': src, 'feed_age_hours': age, 'feed_error': None if s.get('ok', True) else s.get('error'),
-                          'feed_items': len(feed), 'changes': ch, 'audit': audit, 'audit_size': AUDIT}, ensure_ascii=False))
+                          'feed_items': len(feed), 'changes': ch, 'audit': audit, 'audit_size': AUDIT, 'full_check': full}, ensure_ascii=False))
     elif cmd == 'mark':
         src = a[1]; st_p, _ = paths(src); st = jload(st_p, {}); n = 0
         for kv in a[2:]:
