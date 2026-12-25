@@ -541,6 +541,12 @@
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
+    <CODE>37171</CODE>
+    <STOCK>
+      <AMOUNT>135</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
     <CODE>IU-1100</CODE>
     <STOCK>
       <AMOUNT>18</AMOUNT>
@@ -556,12 +562,6 @@
     <CODE>37291</CODE>
     <STOCK>
       <AMOUNT>42</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
-    <CODE>37171</CODE>
-    <STOCK>
-      <AMOUNT>135</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
