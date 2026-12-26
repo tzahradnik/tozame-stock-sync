@@ -111,7 +111,7 @@
   <SHOPITEM>
     <CODE>CBB-100</CODE>
     <STOCK>
-      <AMOUNT>404</AMOUNT>
+      <AMOUNT>403</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -123,7 +123,7 @@
   <SHOPITEM>
     <CODE>3423B</CODE>
     <STOCK>
-      <AMOUNT>100</AMOUNT>
+      <AMOUNT>99</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -223,15 +223,15 @@
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <CODE>PTC-01</CODE>
-    <STOCK>
-      <AMOUNT>56</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
     <CODE>36600</CODE>
     <STOCK>
       <AMOUNT>36</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <CODE>PTC-01</CODE>
+    <STOCK>
+      <AMOUNT>56</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -523,6 +523,18 @@
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
+    <CODE>37171</CODE>
+    <STOCK>
+      <AMOUNT>134</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <CODE>A-901</CODE>
+    <STOCK>
+      <AMOUNT>173</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
     <CODE>34807</CODE>
     <STOCK>
       <AMOUNT>20</AMOUNT>
@@ -541,21 +553,15 @@
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <CODE>37171</CODE>
-    <STOCK>
-      <AMOUNT>134</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
     <CODE>IU-1100</CODE>
     <STOCK>
       <AMOUNT>18</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <CODE>A-901</CODE>
+    <CODE>5732</CODE>
     <STOCK>
-      <AMOUNT>173</AMOUNT>
+      <AMOUNT>7</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -571,12 +577,6 @@
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <CODE>5732</CODE>
-    <STOCK>
-      <AMOUNT>8</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
     <CODE>37285</CODE>
     <STOCK>
       <AMOUNT>18</AMOUNT>
@@ -585,7 +585,7 @@
   <SHOPITEM>
     <CODE>FYS-L</CODE>
     <STOCK>
-      <AMOUNT>45</AMOUNT>
+      <AMOUNT>44</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -897,7 +897,7 @@
   <SHOPITEM>
     <CODE>1838-C</CODE>
     <STOCK>
-      <AMOUNT>8</AMOUNT>
+      <AMOUNT>7</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -915,7 +915,7 @@
   <SHOPITEM>
     <CODE>1835-C</CODE>
     <STOCK>
-      <AMOUNT>8</AMOUNT>
+      <AMOUNT>7</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -951,7 +951,7 @@
   <SHOPITEM>
     <CODE>1847-C</CODE>
     <STOCK>
-      <AMOUNT>8</AMOUNT>
+      <AMOUNT>7</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -987,7 +987,7 @@
   <SHOPITEM>
     <CODE>1844-C</CODE>
     <STOCK>
-      <AMOUNT>8</AMOUNT>
+      <AMOUNT>7</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -1005,7 +1005,7 @@
   <SHOPITEM>
     <CODE>1823-C</CODE>
     <STOCK>
-      <AMOUNT>8</AMOUNT>
+      <AMOUNT>7</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -1023,7 +1023,7 @@
   <SHOPITEM>
     <CODE>1829-C</CODE>
     <STOCK>
-      <AMOUNT>8</AMOUNT>
+      <AMOUNT>7</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -1077,7 +1077,7 @@
   <SHOPITEM>
     <CODE>9041-C</CODE>
     <STOCK>
-      <AMOUNT>8</AMOUNT>
+      <AMOUNT>7</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -1095,7 +1095,7 @@
   <SHOPITEM>
     <CODE>1826-C</CODE>
     <STOCK>
-      <AMOUNT>8</AMOUNT>
+      <AMOUNT>7</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
