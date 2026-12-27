@@ -300,3 +300,7 @@
 2026-12-26 17:37 [hobbychef] run: feed 5.9 h, změn 0, zápisů 0 (audit 80 kódů, 0 nesouladů), nenalezeno v Shoptetu: 37171 38000, chyby: žádné
 2026-12-26 17:37 [mij-web] run: skryto 0, odkryto 0, safe=True
 2026-12-26 17:37 [mij-nove] run: nových 0 (), čeká celkem 0, safe=True
+2026-12-27 07:38 [mij] run: feed 0.3 h, změn 39, zápisů 39 (audit 75 kódů, 0 nesouladů), nenalezeno v Shoptetu: C3010 C3011 C3012 C3013 C3014 C3115 C3117 C3218 C3724 C3757B C3798B C3811B, chyby: žádné (rate limit, zopakováno)
+2026-12-27 07:38 [hobbychef] run: feed 5.5 h, změn 12, zápisů 12 (audit 71 kódů, 0 nesouladů), nenalezeno v Shoptetu: žádné, chyby: žádné
+2026-12-27 07:38 [mij-web] run: skryto 0, odkryto 0, safe=True
+2026-12-27 07:38 [mij-nove] run: nových 0 (), čeká celkem 0, safe=True
