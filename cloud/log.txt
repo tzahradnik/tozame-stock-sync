@@ -360,3 +360,7 @@
 2026-12-31 17:37 [hobbychef] run: feed 7.9 h, změn 0, zápisů 0 (audit 80 kódů, 0 nesouladů), nenalezeno v Shoptetu: žádné, chyby: žádné
 2026-12-31 17:37 [mij-web] run: skryto 0, odkryto 0, safe=True
 2026-12-31 17:37 [mij-nove] run: nových 0 (), čeká celkem 0, safe=True
+2027-01-01 07:37 [mij] run: feed 0.3 h, změn 17, zápisů 17 (audit 77 kódů, 0 nesouladů), nenalezeno v Shoptetu: C3757B C3798B C3811B C4080 C4081 C4082 C4083 C4084 C4100 C4101 C4102, chyby: žádné
+2027-01-01 07:37 [hobbychef] run: feed 2.5 h, změn 2, zápisů 2 (audit 80 kódů, 0 nesouladů), nenalezeno v Shoptetu: 37171 38000, chyby: žádné
+2027-01-01 07:37 [mij-web] run: skryto 0, odkryto 0, safe=True
+2027-01-01 07:37 [mij-nove] run: nových 0 (), čeká celkem 0, safe=True
