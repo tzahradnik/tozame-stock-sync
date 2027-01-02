@@ -372,3 +372,7 @@
 2027-01-01 17:37 [hobbychef] run: feed 2.6 h, změn 2, zápisů 2 (audit 80 kódů, 0 nesouladů), nenalezeno v Shoptetu: 37171, chyby: žádné
 2027-01-01 17:37 [mij-web] run: skryto 0, odkryto 0, safe=True
 2027-01-01 17:37 [mij-nove] run: nových 0 (), čeká celkem 0, safe=True
+2027-01-02 07:38 [mij] run: feed 0.3 h, změn 66, zápisů 66 (audit 78 kódů, 0 nesouladů), nenalezeno v Shoptetu: 0 změn; v auditu nenalezeno 37 kódů, chyby: žádné
+2027-01-02 07:38 [hobbychef] run: feed 2.9 h, změn 0, zápisů 0 (audit 80 kódů, 0 nesouladů), nenalezeno v Shoptetu: 38000, chyby: žádné (2× rate limit, zopakováno)
+2027-01-02 07:38 [mij-web] run: skryto 0, odkryto 0, safe=True
+2027-01-02 07:38 [mij-nove] run: nových 0 (), čeká celkem 0, safe=True
